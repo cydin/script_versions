@@ -1,7 +1,7 @@
 {
   "x_core": {
-    "version": "4.1.0",
-    "changelog": "- Initial Release"
+    "version": "5.1.0",
+    "changelog": "- Security fixes for stashes, billing, plates and trader\n- Fixed handcuffs, starter vehicle, weapon repair and /taxi\n- Improved ESX, QBCore and Qbox support\n- Discord webhooks moved to server.cfg, see README before updating"
   },
   "x_vip": {
     "version": "5.5.1",
