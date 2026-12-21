@@ -27,5 +27,9 @@
   "no_finisher": {
     "version": "1.1.0",
     "changelog": "- Initial Release"
+  },
+  "x_effects": {
+    "version": "1.5.1",
+    "changelog": "- Fixed lifesteal, cooldowns on Linux, assault rifle and stun gun range\n- Hits are now validated by the server (OneSync required)\n- Fixed buff labels, overlapping effects and stuck effects\n- bridge.lua can now be edited\n- Update the weapon names in config.lua, see README before updating"
   }
 }
