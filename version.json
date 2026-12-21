@@ -16,8 +16,8 @@
     "changelog": "- Initial Release"
   },
   "pvp_system": {
-    "version": "4.1.0",
-    "changelog": "- Initial Release"
+    "version": "4.2.0",
+    "changelog": "- Kills are validated by the server (OneSync required)\n- Fixed revive getting stuck, shop refunds, safe zones and duel exploits\n- Leaving a duel is now a forfeit, with a 5 minute time limit\n- Added ox_inventory weapon support\n- Run database.txt again and see README before updating"
   },
 
   "pvp_scripts": {
