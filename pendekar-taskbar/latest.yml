@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/cydin/script_versions/releases/download/pendekar-taskbar-v1.0.0/Pendekar-Taskbar-Setup-1.0.0.exe
+    sha512: e2aDPxEf3kcC8DVoB5Zx8SzAURC6429EYPP6uO/sPATWP4Q5iT9AZsQ/v3Bg2GJznw+HUE2koTnKb3Mf7ttPzQ==
+    size: 121774938
+path: https://github.com/cydin/script_versions/releases/download/pendekar-taskbar-v1.0.0/Pendekar-Taskbar-Setup-1.0.0.exe
+sha512: e2aDPxEf3kcC8DVoB5Zx8SzAURC6429EYPP6uO/sPATWP4Q5iT9AZsQ/v3Bg2GJznw+HUE2koTnKb3Mf7ttPzQ==
+releaseDate: '2027-01-02T15:45:03.777Z'
