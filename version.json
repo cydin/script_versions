@@ -31,5 +31,11 @@
   "x_effects": {
     "version": "1.5.0",
     "changelog": "- Fixed lifesteal, cooldowns on Linux, assault rifle and stun gun range\n- Hits are now validated by the server (OneSync required)\n- Fixed buff labels, overlapping effects and stuck effects\n- bridge.lua can now be edited\n- Update the weapon names in config.lua, see README before updating"
+  },
+  "pendekar_taskbar": {
+    "version": "0.31.1",
+    "changelog": "- The game now tells you when a new version is out\n- You can read its changes before downloading",
+    "changelog_ms": "- Game beritahu bila ada versi baru\n- Perubahannya boleh dibaca sebelum muat turun",
+    "download": "https://github.com/cydin/script_versions/releases"
   }
 }
