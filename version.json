@@ -33,9 +33,8 @@
     "changelog": "- Fixed lifesteal, cooldowns on Linux, assault rifle and stun gun range\n- Hits are now validated by the server (OneSync required)\n- Fixed buff labels, overlapping effects and stuck effects\n- bridge.lua can now be edited\n- Update the weapon names in config.lua, see README before updating"
   },
   "pendekar_taskbar": {
-    "version": "0.31.1",
-    "changelog": "- The game now tells you when a new version is out\n- You can read its changes before downloading",
-    "changelog_ms": "- Game beritahu bila ada versi baru\n- Perubahannya boleh dibaca sebelum muat turun",
-    "download": "https://github.com/cydin/script_versions/releases"
+    "version": "0.34.0",
+    "changelog": "- Seri: give up spare Sacred items to raise one you like from +1 to +5\n- The swap countdown now shows on the hero who was just swapped\n- A fallen hero turns red with a skull\n- Forge three spare Sacred items into one of the kind you choose\n- Fixed: the king of the week lost his wounds when the computer fell asleep\n- Safer saves, and a Quit button that shows its whole text",
+    "changelog_ms": "- Seri: lebur Keramat yang berlebihan untuk naikkan satu Keramat kegemaran dari +1 hingga +5\n- Masa untuk tukar lagi kini ditunjuk pada wira yang baru ditukar\n- Wira yang tumbang jadi merah dengan tanda tengkorak\n- Tempa tiga item Keramat yang berlebihan jadi satu jenis pilihan sendiri\n- Pembetulan: luka raja mingguan hilang bila komputer tidur\n- Save lebih selamat, dan butang Keluar tidak lagi terpotong"
   }
 }
